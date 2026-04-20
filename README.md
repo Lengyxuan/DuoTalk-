@@ -1,2 +1,55 @@
-# DuoTalk-
-A simple and elegant dual-AI debate/dialogue interface, supporting automatic debates between two AI characters, real-time note integration, image upload analysis, with a clean and modern UI style, and mobile responsiveness
+Dou Talk
+一个简洁优雅的双 AI 辩论 / 对话前端界面，支持两个 AI 角色自动辩论、实时笔记整合、图片上传分析，UI 风格清爽现代，移动端自适应。
+✨ 功能亮点
+双 AI 自动辩论：Builder（构建者）+ Critic（批判者）双向对话
+实时整合笔记：自动生成 Markdown 辩论记录，支持编辑 / 复制 / 预览
+图片上传分析：支持单张图片上传，AI 可识别并结合图片讨论
+优雅 UI 设计：柔和配色、流畅动画、舒适气泡对话样式
+完整控制能力：开始 / 终止 / 继续 / 清空 / 新对话，自由掌控流程
+本地会话存储：自动保存历史对话，刷新不丢失
+API 灵活配置：支持自定义 Base URL、模型名、API Key
+移动端适配：手机 / 平板友好，笔记弹窗适配小屏
+🚀 快速开始
+1. 直接使用
+将代码保存为 index.html，必须通过本地服务器运行，不可直接双击打开：
+bash
+运行
+# 推荐使用任意本地 HTTP 服务器
+npx serve .
+# 或
+python -m http.server 3006
+打开浏览器访问：http://localhost:3006
+2. 配置 API
+点击右上角「设置」，填写：
+Builder / Critic 的 API Key、模型、Base URL
+最大辩论轮数（1~20）
+可单独测试连接
+3. 开始使用
+输入问题 / 观点
+（可选）上传图片
+发送后自动开始辩论
+左侧实时生成完整笔记
+🎨 界面预览
+对话区：气泡样式，三色区分用户 / Builder / Critic
+笔记区：实时预览 + Markdown 源码编辑
+控制栏：终止、继续、新对话、清空
+设置面板：双 AI 独立配置 + 连接测试
+移动端：隐藏侧边栏，笔记使用弹窗
+📁 文件结构
+plaintext
+index.html    # 主界面（HTML + CSS + JS）
+README.md     # 说明文档
+🔧 技术特性
+纯前端实现，无框架依赖
+本地 localStorage 持久化
+SSE 流式对话（可对接后端）
+响应式布局 + 优雅滚动条
+Markdown 实时渲染
+图片压缩与预览
+📌 使用提示
+必须运行在 http://localhost 或 http://127.0.0.1 下
+模型建议使用支持多轮对话的版本
+图片大小限制 5MB，仅支持单张
+笔记可直接复制导出
+📝 License
+MIT
